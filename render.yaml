@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: office-corner-79828
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /api/info
+    envVars:
+      - key: DB_URL
+        sync: false
+      - key: DB_USERNAME
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: PARTNER_NAME
+        sync: false
+      - key: PARTNER_PRODUCTS_URL
+        sync: false
