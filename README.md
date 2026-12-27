@@ -2,11 +2,11 @@
 
 An online marketplace that shows its own products next to products of an external supplier. The supplier is a separate application, Gadget Hub. Each application has its own database, and they exchange data only through REST APIs, in both directions.
 
-|                      | This application (Office Corner) | Partner application (Gadget Hub) |
-|----------------------|-------------------------------|-------------------------------------|
-| Student ID           | 79828                         | 79828                               |
-| Deployed application | TODO                          | TODO                                |
-| GitHub repository    | this repository               | TODO                                |
+| | This application (Office Corner) | Partner application (Gadget Hub) |
+|---|---|---|
+| Student ID | 79828 | 79828 |
+| Deployed application | <https://office-corner-79828.onrender.com> | <https://gadget-hub-79828.onrender.com> |
+| GitHub repository | <https://github.com/Tur-Maksym-79828/Practical-Assignment-Cross-Application-REST-API-Integration2> | <https://github.com/Tur-Maksym-79828/Practical-Assignment-Cross-Application-REST-API-Integration> |
 
 I completed this assignment without a partner, as permitted by the lecturer, and built both applications. They are independent projects with separate repositories, databases and deployments.
 
